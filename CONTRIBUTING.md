@@ -39,7 +39,7 @@ request: a maintainer will help you finish it. The full standards below apply to
 draft.
 
 **Questions about software engineering are always welcome**: Git, tests, type checking, the automated checks, or how
-to structure your code. Write to the maintainers directly at dhandy1@uni-koeln.de. Nobody is expected to know all of
+to structure your code. Write to the maintainers directly at d.handy@uni-koeln.de. Nobody is expected to know all of
 this already.
 
 The rest of this guide is a reference. Read the section you need when you need it.
